@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>My Personal Blog</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      body {
+        font-family: "Poppins", sans-serif;
+      }
+
+      /* Fade Left Animation */
+      @keyframes fadeInLeft {
+        from {
+          opacity: 0;
+          transform: translateX(-50px);
+        }
+
+        to {
+          opacity: 1;
+          transform: translateX(0);
+        }
+      }
+
+      .animate-fadeInLeft {
+        animation: fadeInLeft 1s ease forwards;
+      }
+
+      /* Float Animation */
+      @keyframes float {
+        0% {
+          transform: translateY(0px);
+        }
+
+        50% {
+          transform: translateY(-15px);
+        }
+
+        100% {
+          transform: translateY(0px);
+        }
+      }
+
+      .animate-float {
+        animation: float 4s ease-in-out infinite;
+      }
+
+      /* Fade Up Animation */
+      @keyframes fadeUp {
+        from {
+          opacity: 0;
+          transform: translateY(40px);
+        }
+
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .animate-fadeUp {
+        animation: fadeUp 1s ease forwards;
+      }
+    </style>
+  </head>
+
+  <body class="bg-gray-100 text-gray-800">
+
+    <!-- ================= NAVBAR ================= -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+      <div
+        class="container mx-auto px-6 py-4 flex justify-between items-center"
+      >
+        <h1 class="text-3xl font-bold text-blue-600">
+          MyBlog
+        </h1>
+
+        <ul class="hidden md:flex gap-8 font-medium">
+          <li>
+            <a href="#" class="hover:text-blue-600 transition duration-300">
+              Home
+            </a>
+          </li>
+
+          <li>
+            <a href="#" class="hover:text-blue-600 transition duration-300">
+              Blogs
+            </a>
+          </li>
+
+          <li>
+            <a href="#" class="hover:text-blue-600 transition duration-300">
+              About
+            </a>
+          </li>
+
+          <li>
+            <a href="#" class="hover:text-blue-600 transition duration-300">
+              Contact
+            </a>
+          </li>
+        </ul>
+
+        <button
+          class="bg-blue-600 text-white px-5 py-2 rounded-full hover:bg-blue-700 transition duration-300"
+        >
+          Subscribe
+        </button>
+      </div>
+    </nav>
+
+    <!-- ================= HERO SECTION ================= -->
+    <section
+      class="bg-gradient-to-r from-blue-600 to-indigo-700 text-white py-24"
+    >
+      <div
+        class="container mx-auto px-6 flex flex-col-reverse md:flex-row items-center gap-12"
+      >
+        <!-- Left -->
+        <div class="md:w-1/2 animate-fadeInLeft">
+          <h1 class="text-5xl md:text-6xl font-extrabold leading-tight">
+            Welcome To My
+            <span class="text-yellow-300">Personal Blog</span>
+          </h1>
+
+          <p class="mt-6 text-lg text-gray-200 leading-8">
+            A place where I share life lessons, motivation,
+            creativity, productivity, and personal experiences.
+          </p>
+
+          <div class="mt-8 flex gap-4">
+            <button
+              class="bg-yellow-400 text-black px-6 py-3 rounded-full font-semibold hover:scale-105 transition duration-300"
+            >
+              Read Blogs
+            </button>
+
+            <button
+              class="border border-white px-6 py-3 rounded-full hover:bg-white hover:text-black transition duration-300"
+            >
+              Learn More
+            </button>
+          </div>
+        </div>
+
+        <!-- Right -->
+        <div class="md:w-1/2 flex justify-center animate-float">
+          <img
+            src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?q=80&w=1200&auto=format&fit=crop"
+            alt="Hero Image"
+            class="rounded-3xl shadow-2xl w-full max-w-lg"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BLOG POSTS ================= -->
+    <main class="container mx-auto px-6 py-16">
+
+      <h2 class="text-4xl font-bold text-center mb-12">
+        Latest Blog Posts
+      </h2>
+
+      <section class="grid gap-10 md:grid-cols-2 lg:grid-cols-2">
+
+        <!-- Post 1 -->
+        <article
+          class="bg-white p-8 rounded-3xl shadow-lg hover:-translate-y-2 hover:shadow-2xl transition duration-500 animate-fadeUp"
+        >
+          <h2 class="text-2xl font-bold mb-2">
+            Hello, This Is My Journey
+          </h2>
+
+          <small class="text-gray-500">
+            Posted by Wasim on July 16
+          </small>
+
+          <p class="mt-5 leading-8 text-gray-700">
+            Starting a personal blog feels strange and exciting at the same
+            time. I wanted a space where I could share thoughts,
+            experiences, and life lessons honestly.
+          </p>
+
+          <h3 class="text-xl font-semibold mt-5 mb-3">
+            Here, you’ll find:
+          </h3>
+
+          <ul class="list-disc list-inside space-y-2 text-gray-700">
+            <li>Personal stories</li>
+            <li>Life lessons</li>
+            <li>Productivity tips</li>
+            <li>Creativity ideas</li>
+            <li>Life reflections</li>
+          </ul>
+
+          <button
+            class="mt-6 bg-blue-600 text-white px-5 py-2 rounded-full hover:bg-blue-700 transition"
+          >
+            Read More
+          </button>
+        </article>
+
+        <!-- Post 2 -->
+        <article
+          class="bg-white p-8 rounded-3xl shadow-lg hover:-translate-y-2 hover:shadow-2xl transition duration-500 animate-fadeUp"
+        >
+          <h2 class="text-2xl font-bold mb-2">
+            What I Learned From Starting Over
+          </h2>
+
+          <small class="text-gray-500">
+            Posted by Moris on Aug 5
+          </small>
+
+          <p class="mt-5 leading-8 text-gray-700">
+            Sometimes life changes suddenly. Plans fail, confidence
+            disappears, and you have to rebuild yourself from scratch.
+          </p>
+
+          <h3 class="text-xl font-semibold mt-5">
+            Small progress still matters.
+          </h3>
+
+          <p class="mt-4 text-gray-700 leading-8">
+            Starting over is not failure. It is another chance to grow,
+            learn, and become stronger than before.
+          </p>
+
+          <button
+            class="mt-6 bg-blue-600 text-white px-5 py-2 rounded-full hover:bg-blue-700 transition"
+          >
+            Read More
+          </button>
+        </article>
+
+        <!-- Post 3 -->
+        <article
+          class="bg-white p-8 rounded-3xl shadow-lg hover:-translate-y-2 hover:shadow-2xl transition duration-500 animate-fadeUp"
+        >
+          <h2 class="text-2xl font-bold mb-2">
+            A Simple Life Feels Better
+          </h2>
+
+          <small class="text-gray-500">
+            Posted by Wasim on July 16
+          </small>
+
+          <p class="mt-5 text-gray-700 leading-8">
+            Recently, I’ve been trying to simplify my life and focus more
+            on peace instead of pressure.
+          </p>
+
+          <ul class="list-disc list-inside mt-4 space-y-2">
+            <li>Less stress</li>
+            <li>More peace</li>
+            <li>Morning walks</li>
+            <li>Reading books</li>
+            <li>Enjoying quiet moments</li>
+          </ul>
+
+          <button
+            class="mt-6 bg-blue-600 text-white px-5 py-2 rounded-full hover:bg-blue-700 transition"
+          >
+            Read More
+          </button>
+        </article>
+
+        <!-- Post 4 -->
+        <article
+          class="bg-white p-8 rounded-3xl shadow-lg hover:-translate-y-2 hover:shadow-2xl transition duration-500 animate-fadeUp"
+        >
+          <h2 class="text-2xl font-bold mb-2">
+            You Don’t Need Everything Figured Out
+          </h2>
+
+          <small class="text-gray-500">
+            Posted by Wasim on July 16
+          </small>
+
+          <p class="mt-5 text-gray-700 leading-8">
+            Most people are figuring things out as they go. Growth is slow,
+            quiet, and often invisible.
+          </p>
+
+          <ul class="list-disc list-inside mt-4 space-y-2">
+            <li>Trying again after failure</li>
+            <li>Learning from mistakes</li>
+            <li>Improving daily</li>
+            <li>Building discipline</li>
+          </ul>
+
+          <button
+            class="mt-6 bg-blue-600 text-white px-5 py-2 rounded-full hover:bg-blue-700 transition"
+          >
+            Read More
+          </button>
+        </article>
+
+      </section>
+    </main>
+
+    <!-- ================= NEWSLETTER SECTION ================= -->
+    <section class="bg-blue-600 text-white py-16">
+      <div class="container mx-auto px-6 text-center">
+
+        <h2 class="text-4xl font-bold">
+          Subscribe To My Newsletter
+        </h2>
+
+        <p class="mt-4 text-lg text-gray-200">
+          Get the latest blog posts and inspiration directly in your inbox.
+        </p>
+
+        <div
+          class="mt-8 flex flex-col md:flex-row justify-center gap-4"
+        >
+          <input
+            type="email"
+            placeholder="Enter your email"
+            class="px-5 py-3 rounded-full text-black w-full md:w-96 outline-none"
+          />
+
+          <button
+            class="bg-yellow-400 text-black px-6 py-3 rounded-full font-semibold hover:scale-105 transition duration-300"
+          >
+            Subscribe
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="bg-gray-900 text-white py-10">
+      <div class="container mx-auto px-6 text-center">
+
+        <h2 class="text-3xl font-bold">
+          My Personal Blog
+        </h2>
+
+        <p class="mt-4 text-gray-400 max-w-2xl mx-auto">
+          Thank you for visiting my blog. I hope my stories,
+          experiences, and thoughts inspire you in some way.
+        </p>
+
+        <!-- Social Links -->
+        <div class="flex justify-center gap-6 mt-6">
+          <a
+            href="#"
+            class="hover:text-blue-400 transition duration-300"
+          >
+            Facebook
+          </a>
+
+          <a
+            href="#"
+            class="hover:text-pink-400 transition duration-300"
+          >
+            Instagram
+          </a>
+
+          <a
+            href="#"
+            class="hover:text-blue-300 transition duration-300"
+          >
+            Twitter
+          </a>
+
+          <a
+            href="#"
+            class="hover:text-red-400 transition duration-300"
+          >
+            YouTube
+          </a>
+        </div>
+
+        <div class="border-t border-gray-700 mt-8 pt-6">
+          <p class="text-gray-500 text-sm">
+            © 2026 Wasim Akhtar | Web Developer & UI/UX Designer | All Rights Reserved
+          </p>
+        </div>
+      </div>
+    </footer>
+
+  </body>
+</html>
